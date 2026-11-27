@@ -1,0 +1,1 @@
+# lafayette-local-ads
